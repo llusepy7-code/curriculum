@@ -17,7 +17,6 @@ body {
     min-height: 100vh;
 }
 
-/* Iconos SVG */
 .ico {
     width: 18px;
     height: 18px;
@@ -28,7 +27,7 @@ body {
     color: #34d399;
 }
 
-/* Barra superior compacta */
+/* Barra superior */
 .navbar {
     max-width: 1220px;
     margin: 0 auto;
@@ -98,12 +97,12 @@ body {
     box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
 }
 
-/* Hero compacto */
+/* Hero */
 .hero-grid {
     display: grid;
-    grid-template-columns: 1.4fr 0.9fr;
+    grid-template-columns: 1.35fr 0.95fr;
     gap: 22px;
-    margin-bottom: 38px;
+    margin-bottom: 36px;
 }
 
 .eyebrow {
@@ -200,47 +199,64 @@ h1 span {
     color: #94a3b8;
 }
 
-/* Tarjeta derecha y foto un pelín más pequeña */
+/* Tarjeta derecha: foto mediana vertical sin recortes */
 .card-derecha {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
 }
 
+.foto-header {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 18px;
+    background: rgba(8, 17, 26, 0.65);
+    border: 1px solid rgba(52, 211, 153, 0.22);
+    border-radius: 14px;
+    padding: 14px;
+}
+
 .foto-wrapper {
-    border-radius: 13px;
+    width: 170px;
+    height: 195px;
+    border-radius: 12px;
     overflow: hidden;
-    margin-bottom: 16px;
-    border: 2px solid rgba(52, 211, 153, 0.35);
+    border: 2px solid rgba(52, 211, 153, 0.45);
     background-color: #ffffff;
+    flex-shrink: 0;
 }
 
 .foto-wrapper img {
     width: 100%;
-    height: 235px;
+    height: 100%;
     object-fit: cover;
-    object-position: center 20%;
+    object-position: center 18%;
     display: block;
 }
 
-.estado-badge {
-    background: #08121c;
-    border-top: 1px solid rgba(52, 211, 153, 0.3);
-    padding: 10px 14px;
-    font-size: 14px;
-    color: #ffffff;
+.estado-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
 }
 
 .estado-linea {
     display: flex;
     align-items: center;
+    font-size: 15px;
+    color: #ffffff;
 }
 
 .estado-sub {
     color: #cbd5e1;
-    font-size: 12px;
-    display: block;
-    margin-top: 2px;
+    font-size: 13px;
+}
+
+.estado-rol {
+    color: #34d399;
+    font-size: 13px;
+    font-weight: 600;
 }
 
 .punto-verde {
@@ -250,6 +266,7 @@ h1 span {
     background-color: #34d399;
     border-radius: 50%;
     margin-right: 8px;
+    flex-shrink: 0;
 }
 
 .focus-titulo {
@@ -279,10 +296,10 @@ h1 span {
     gap: 8px;
 }
 
-/* Secciones con espacio arriba al pulsar en el menú */
+/* Secciones */
 .seccion {
-    margin-bottom: 42px;
-    scroll-margin-top: 90px;
+    margin-bottom: 40px;
+    scroll-margin-top: 85px;
 }
 
 .seccion-final {
@@ -347,7 +364,6 @@ h1 span {
     margin-bottom: 0;
 }
 
-/* Centrado limpio en Experiencia y Perfil */
 #experiencia .card,
 #perfil .card {
     display: flex;
@@ -364,13 +380,9 @@ h1 span {
     border-top: 1px solid rgba(255, 255, 255, 0.08);
 }
 
-.estudio-separador .meta {
-    margin-bottom: 0;
-}
-
 .badge-estado {
     display: inline-block;
-    margin-top: 12px;
+    margin-top: 10px;
     font-size: 11px;
     font-weight: 700;
     text-transform: uppercase;
@@ -399,7 +411,7 @@ h1 span {
     border-radius: 8px;
 }
 
-/* Bloque Contacto centrado en 2x2 */
+/* Contacto centrado en 2x2 */
 .contacto-card {
     padding: 40px 32px;
 }
@@ -472,6 +484,10 @@ a.contacto-item:hover {
     }
     h1 {
         font-size: 36px;
+    }
+    .foto-wrapper {
+        width: 125px;
+        height: 145px;
     }
     .contacto-card {
         padding: 28px 20px;
