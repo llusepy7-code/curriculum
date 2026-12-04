@@ -336,10 +336,13 @@ h1 span {
 
 .meta {
     font-size: 14px;
+    line-height: 1.5;
     color: #34d399;
     font-weight: 700;
-    margin-bottom: 10px;
+    margin-bottom: 12px;
     display: block;
+    text-align: left;
+    word-spacing: normal;
 }
 
 .card p {
@@ -348,13 +351,30 @@ h1 span {
 }
 
 .card ul {
-    margin-left: 18px;
+    padding-left: 18px;
+    margin-left: 0;
     color: #e2e8f0;
     font-size: 15px;
 }
 
 .card li {
-    margin-bottom: 6px;
+    margin-bottom: 7px;
+}
+
+.card li:last-child {
+    margin-bottom: 0;
+}
+
+/* Equilibrio y centrado limpio */
+#experiencia .card,
+#perfil .card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#perfil .card p {
+    line-height: 1.7;
 }
 
 .estudio-bloque {
@@ -381,6 +401,7 @@ h1 span {
     border: 1px solid rgba(52, 211, 153, 0.35);
     padding: 4px 10px;
     border-radius: 6px;
+    align-self: flex-start;
 }
 
 /* Pastillas Stack */
