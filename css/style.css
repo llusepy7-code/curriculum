@@ -199,7 +199,7 @@ h1 span {
     color: #94a3b8;
 }
 
-/* Tarjeta derecha con foto pequeña */
+/* Tarjeta derecha con foto mediana */
 .card-derecha {
     display: flex;
     flex-direction: column;
@@ -209,18 +209,18 @@ h1 span {
 .foto-header {
     display: flex;
     align-items: center;
-    gap: 16px;
+    gap: 18px;
     margin-bottom: 18px;
     background: rgba(8, 17, 26, 0.6);
     border: 1px solid rgba(52, 211, 153, 0.2);
     border-radius: 14px;
-    padding: 12px;
+    padding: 14px;
 }
 
 .foto-wrapper {
-    width: 115px;
-    height: 130px;
-    border-radius: 11px;
+    width: 170px;
+    height: 190px;
+    border-radius: 12px;
     overflow: hidden;
     border: 2px solid rgba(52, 211, 153, 0.45);
     background-color: #ffffff;
@@ -328,150 +328,4 @@ h1 span {
 .card h3 {
     font-size: 17px;
     color: #ffffff;
-    margin-bottom: 6px;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-}
-
-.meta {
-    font-size: 14px;
-    color: #34d399;
-    font-weight: 700;
-    margin-bottom: 10px;
-    display: block;
-}
-
-.card p {
-    font-size: 15px;
-    color: #cbd5e1;
-}
-
-.card ul {
-    margin-left: 18px;
-    color: #e2e8f0;
-    font-size: 15px;
-}
-
-.card li {
-    margin-bottom: 6px;
-}
-
-.estudio-bloque {
-    margin-bottom: 16px;
-}
-
-.estudio-separador {
-    padding-top: 14px;
-    border-top: 1px solid rgba(255, 255, 255, 0.08);
-}
-
-.estudio-separador .meta {
-    margin-bottom: 0;
-}
-
-.badge-estado {
-    display: inline-block;
-    margin-top: 10px;
-    font-size: 11px;
-    font-weight: 700;
-    text-transform: uppercase;
-    color: #34d399;
-    background: rgba(52, 211, 153, 0.15);
-    border: 1px solid rgba(52, 211, 153, 0.35);
-    padding: 4px 10px;
-    border-radius: 6px;
-}
-
-/* Pastillas Stack */
-.pills-wrap {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-top: 12px;
-}
-
-.pill {
-    background: rgba(8, 17, 26, 0.95);
-    border: 1px solid rgba(52, 211, 153, 0.25);
-    color: #f1f5f9;
-    font-size: 13px;
-    padding: 7px 12px;
-    border-radius: 8px;
-}
-
-/* Contacto centrado 2x2 */
-.contacto-card {
-    padding: 36px 28px;
-}
-
-.contacto-header {
-    text-align: center;
-    margin-bottom: 26px;
-}
-
-.contacto-header h2 {
-    font-size: 32px;
-    margin-bottom: 6px;
-}
-
-.contacto-header p {
-    color: #94a3b8;
-    font-size: 15px;
-}
-
-.contacto-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 14px;
-    max-width: 760px;
-    margin: 0 auto;
-}
-
-.contacto-item {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-    background: rgba(8, 17, 26, 0.85);
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    padding: 14px 18px;
-    border-radius: 12px;
-    color: #f1f5f9;
-    text-decoration: none;
-    font-size: 15px;
-    font-weight: 500;
-    transition: border-color 0.2s, transform 0.2s;
-}
-
-a.contacto-item:hover {
-    border-color: #34d399;
-    transform: translateY(-2px);
-}
-
-.footer {
-    text-align: center;
-    padding: 24px 20px;
-    border-top: 1px solid rgba(255, 255, 255, 0.08);
-    color: #64748b;
-    font-size: 13px;
-}
-
-@media (max-width: 860px) {
-    .hero-grid,
-    .grid-2,
-    .grid-3,
-    .contacto-grid {
-        grid-template-columns: 1fr;
-    }
-    .nav-links {
-        display: none;
-    }
-    h1 {
-        font-size: 34px;
-    }
-    .foto-wrapper {
-        width: 95px;
-        height: 110px;
-    }
-}
+    margin-bottom
